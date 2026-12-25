@@ -1,0 +1,7 @@
+# Lisansı yeniden dağıtıma izin vermiyor; kur.sh indirir.
+.claude/skills/scrolltide-ai-studio/library/*.md
+!.claude/skills/scrolltide-ai-studio/library/INDEX.md
+
+node_modules/
+__pycache__/
+.env
